@@ -4,7 +4,7 @@ This is my intro i use for some videos i made this is now under license MIT-0 fo
 You can download the "sb3 file"
 
 [here:
-](https://www.stormwindsky.com/PublicDomain/HTML/Useful/ZIP%20to%20SB3%20Converter.html/refs/heads/main.zip)
+](https://www.stormwindsky.com/PublicDomain/HTML/Useful/ZIP%20to%20SB3%20Converter.html?=https://github.com/Stormwindsky/My-Intro-2026-Late-Open-Sourced/archive/refs/heads/main.zip)
 
 (NOTE: TURBOWARP IS HIGHLY RECOMMENDED)
 
